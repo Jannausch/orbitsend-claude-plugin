@@ -12,7 +12,7 @@
   "repository": "https://github.com/Jannausch/orbitsend-claude-plugin",
   "license": "MIT",
   "keywords": ["brief", "mailing", "post", "lettershop", "direct-mail", "letters"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Jannausch/orbitsend-claude-plugin#readme",
   "supportUrl": "https://orbitsend.de/kontakt",
   "privacyPolicyUrl": "https://orbitsend.de/datenschutz",
