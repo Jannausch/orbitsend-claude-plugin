@@ -18,7 +18,7 @@ OrbitSend druckt Briefe, steckt sie in Umschläge und liefert sie bei der Deutsc
 | Versandentwurf | shipment draft    | vorbereitet, noch nichts gedruckt, noch nichts abgebucht                |
 | Versandauftrag | shipment          | bestätigt und abgebucht                                                 |
 
-Mit dem Nutzer von „Brief“ sprechen, nicht von „Kampagne“. So heißt es auch im Portal.
+Im Gespräch reicht „Brief“. Im Portal steht er unter „Kampagnen“; das dazusagen, wenn der Nutzer ihn dort suchen soll.
 
 ## Was vorher klar sein muss
 

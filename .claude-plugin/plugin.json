@@ -1,7 +1,7 @@
 {
   "name": "orbitsend",
   "displayName": "OrbitSend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Gedruckte Briefe mit OrbitSend schreiben, als Musterseite ansehen und an Kunden verschicken. Gedruckt und abgebucht wird erst nach Ihrer Zustimmung.",
   "author": {
     "name": "Jannausch Dialogmarketing GmbH",

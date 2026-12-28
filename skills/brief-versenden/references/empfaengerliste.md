@@ -13,7 +13,7 @@ Die Liste geht als Zeilen in den Aufruf, nicht als Datei. Jede Zeile hat eine An
 | `postalCode`   | ja      | fünf Ziffern, als Text                                     |
 | `city`         | ja      | der Ort                                                    |
 
-- Excel streicht führende Nullen. Eine Postleitzahl mit vier Ziffern ist fast immer eine mit verlorener Null (`1067` ist `01067`). Ergänzen und dem Nutzer sagen, bei wie vielen Zeilen.
+- **Eine Postleitzahl mit vier Ziffern nicht selbst auffüllen.** Entweder hat Excel die führende Null gestrichen (`1067` statt `01067`), oder die Anschrift liegt im Ausland, etwa in Österreich. Die Zeilen nennen, die Vermutung dazusagen und die Null erst ergänzen, wenn der Nutzer zustimmt.
 - Hat eine Zeile nur eine Firma und keinen Namen, nicht raten und keinen Ansprechpartner erfinden. Den Nutzer fragen, was in `name` stehen soll.
 - Anschriften außerhalb Deutschlands gehen nicht. Diese Zeilen nennen und weglassen, wenn der Nutzer einverstanden ist.
 - Nur die Spalten übertragen, die der Brief braucht. Telefonnummern, Geburtsdaten oder Notizen aus der Liste bleiben draußen.
