@@ -1,0 +1,15 @@
+{
+  "name": "jannausch",
+  "owner": {
+    "name": "Jannausch Dialogmarketing GmbH",
+    "email": "info@jannausch.de"
+  },
+  "description": "Plugins von Jannausch Dialogmarketing für Claude",
+  "plugins": [
+    {
+      "name": "orbitsend",
+      "source": "./",
+      "description": "Gedruckte Briefe mit OrbitSend schreiben, als Musterseite ansehen und an Kunden verschicken."
+    }
+  ]
+}

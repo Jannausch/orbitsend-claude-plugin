@@ -1,0 +1,20 @@
+{
+  "name": "orbitsend",
+  "displayName": "OrbitSend",
+  "version": "1.0.0",
+  "description": "Gedruckte Briefe mit OrbitSend schreiben, als Musterseite ansehen und an Kunden verschicken. Gedruckt und abgebucht wird erst nach Ihrer Zustimmung.",
+  "author": {
+    "name": "Jannausch Dialogmarketing GmbH",
+    "email": "info@jannausch.de",
+    "url": "https://orbitsend.de"
+  },
+  "homepage": "https://orbitsend.de",
+  "repository": "https://github.com/Jannausch/orbitsend-claude-plugin",
+  "license": "MIT",
+  "keywords": ["brief", "mailing", "post", "lettershop", "direct-mail", "letters"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Jannausch/orbitsend-claude-plugin#readme",
+  "supportUrl": "https://orbitsend.de/kontakt",
+  "privacyPolicyUrl": "https://orbitsend.de/datenschutz",
+  "termsOfServiceUrl": "https://orbitsend.de/agb"
+}

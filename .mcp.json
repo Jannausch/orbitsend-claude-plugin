@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orbitsend": {
+      "type": "http",
+      "url": "https://mcp.orbitsend.de/mcp"
+    }
+  }
+}
